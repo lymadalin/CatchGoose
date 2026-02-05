@@ -16,7 +16,8 @@ A fun and interactive web game where you challenge your reflexes by catching elu
 
 ## 👩‍💻 Author / 作者
 
-**Cherie (丫丫)**
+**Mark（老马）**
+**Cherie (千熠)**
 
 ## 🛠️ Tech Stack / 技术栈
 
@@ -40,7 +41,7 @@ A fun and interactive web game where you challenge your reflexes by catching elu
    Open your browser at `http://localhost:5173`.
    在浏览器中打开 `http://localhost:5173`。
 
-4. 你可以使用在线发布的版本：[Catch The Goose](https://catchthegoose.vercel.app/)
+4. 你可以使用在线发布的版本：[Catch The Goose](https://catch-the-goose.vercel.app/)
 
 5. Enjoy the game! / 开始游戏吧！
 
