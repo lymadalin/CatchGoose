@@ -1,57 +1,54 @@
-# React + TypeScript + Vite
+# 🦢 Catch The Goose 🦢
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A fun and interactive web game where you challenge your reflexes by catching elusive geese!
+一个有趣的大鹅捕捉网页游戏，挑战你的反应速度！
 
-Currently, two official plugins are available:
+## 🎮 Features / 游戏特性
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Funny Audio**: Enjoy humorous background music (`funny.mp3`) and "honk" sounds (`honk.mp3`) when you catch a goose.
+  **趣味音效**：享受滑稽的背景音乐和抓到大鹅时的"Honk"叫声。
+- **Bilingual Support**: Fully supports both English and Chinese interfaces.
+  **双语支持**：完全支持中文和英文界面切换。
+- **Responsive Design**: Optimized for various screen sizes with fixed aspect ratio to prevent distortion.
+  **响应式设计**：针对不同屏幕尺寸优化，保持固定画面比例，防止画面变形。
+- **Cute Graphics**: Geese wearing hats!
+  **可爱画风**：戴帽子的大鹅！
 
-## Expanding the ESLint configuration
+## 👩‍💻 Author / 作者
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+**Cherie (丫丫)**
 
-```js
-export default tseslint.config({
-  extends: [
-    // Remove ...tseslint.configs.recommended and replace with this
-    ...tseslint.configs.recommendedTypeChecked,
-    // Alternatively, use this for stricter rules
-    ...tseslint.configs.strictTypeChecked,
-    // Optionally, add this for stylistic rules
-    ...tseslint.configs.stylisticTypeChecked,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
-```
+## 🛠️ Tech Stack / 技术栈
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+- React
+- TypeScript
+- Vite
+- Canvas API
+- Zustand (State Management)
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## 🚀 How to Play / 如何开始
 
-export default tseslint.config({
-  extends: [
-    // other configs...
-    // Enable lint rules for React
-    reactX.configs['recommended-typescript'],
-    // Enable lint rules for React DOM
-    reactDom.configs.recommended,
-  ],
-  languageOptions: {
-    // other options...
-    parserOptions: {
-      project: ['./tsconfig.node.json', './tsconfig.app.json'],
-      tsconfigRootDir: import.meta.dirname,
-    },
-  },
-})
-```
+1. Clone the repository / 克隆仓库
+2. Install dependencies / 安装依赖:
+   ```bash
+   npm install
+   ```
+3. Start the game / 启动游戏:
+   ```bash
+   npm run dev
+   ```
+   Open your browser at `http://localhost:5173`.
+   在浏览器中打开 `http://localhost:5173`。
+
+4. 你可以使用在线发布的版本：[Catch The Goose](https://catchthegoose.vercel.app/)
+
+5. Enjoy the game! / 开始游戏吧！
+
+## 📸 Preview / 预览
+
+![Start Screen](screenshoots/welcome.png)
+*Start Screen / 开始界面*
+
+![Game Screen](screenshoots/main.png)
+*Gameplay / 游戏界面*
+
